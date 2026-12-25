@@ -35,7 +35,7 @@ function App() {
 
     try {
       const response = await axios.post(
-        'http://localhost:8080/process',
+        '/process',
         {
           image_base64: imageBase64,
           caption_mode: captionMode,
